@@ -12,11 +12,16 @@ window.TCONF = {
   "#d9822b"
  ],
  "factTitle": "⚖️ ほんとうのこと（制度の事実）",
+ "notice": "第1話は読めます。第2話から先は制作中です。",
  "studentsOpen": true,
  "studentEps": [
   1
  ],
- "openTravels": [],
+ "openTravels": [
+  "rekishi",
+  "chiri",
+  "koumin"
+ ],
  "ver": "s1",
  "repo": "koumin-travel"
 };
