@@ -12,21 +12,23 @@ window.TCONF = {
   "#d9822b"
  ],
  "factTitle": "⚖️ ほんとうのこと（制度の事実）",
- "notice": "第1〜5話は読めます。第6話から先は制作中です。",
+ "notice": "第1〜7話は読めます。第8話から先は制作中です。",
  "studentsOpen": true,
  "studentEps": [
   1,
   2,
   3,
   4,
-  5
+  5,
+  6,
+  7
  ],
  "openTravels": [
   "rekishi",
   "chiri",
   "koumin"
  ],
- "ver": "s5",
+ "ver": "s6",
  "repo": "koumin-travel"
 };
 window.TEP = {};
